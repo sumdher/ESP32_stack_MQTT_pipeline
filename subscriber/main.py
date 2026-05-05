@@ -56,7 +56,7 @@ def on_message(client, userdata, msg):
             point.time(ts, WritePrecision.SECONDS)
 
         if "uptime" in data:
-            point.field("uptime_ms", int(data["uptime"]))
+            point.field("uptime_s", int(data["uptime"]))
         if "rssi" in data:
             point.field("rssi", int(data["rssi"]))
 
